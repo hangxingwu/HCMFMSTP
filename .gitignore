@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+.env
+.env.local
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+dist/
+build/
+
